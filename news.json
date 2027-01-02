@@ -1,159 +1,753 @@
 {
-  "updated_at": "2027-01-01T03:40:24.704588+00:00",
+  "updated_at": "2027-01-02T03:14:40.602810+00:00",
   "items": [
     {
-      "time": "1 ม.ค.",
+      "time": "2 ม.ค.",
+      "region": "Google News: Sports",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance. - FOX Sports",
+      "detail": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance.&nbsp;&nbsp;FOX Sports",
+      "image": "",
+      "source": "Google News: Sports",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2tMUkZzU2JSNHBVQ25UcGhWQzFCWHpSQzVnX3dBTnZzMWIySnNKLWV1VmF1V1NwcFBVUEN2RjB6R2tRZ1BxQXo0QUlvbDByUFkyTmNkQlloWHhPR015bU1UaWZXRWYwNGdMS3g0bTFicms0dFpsYW5nclpZYXJ5LUwtaDJNN0tqTkNhdlk3eXpDRUJGVjJlc3pFcXNpNklIWEVJZ3pmZ3pYeWwybUl6TGJsWGhFM3hSZUHSAboBQVVfeXFMUHFhZkowb1Jpa093V1ZmMmdobG5LRlZZR3MzX3c2YTJJeV9EQW1TS2ZnWnBqMlM5d0VlSVhIY1FwUU5NVC15QWRGYzJPdkFxRk4xZHJaRXZkYW11WlJnTjdaOHE4ejJubEJMRGVRUGVYd090RTRfT0cyWXhUOEcxRzVraDNPaXl2dFd2b0lMckZSNVBueDRTS2dwd3BVOGRQSGsxR0ZwRHVCWGhreTF3WmVkWHJKaGx5OWNn?oc=5"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Google News: Sports",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Dylan Laube’s Pro Bowl Nod Shows Raiders’ Player Development - Yahoo Sports",
+      "detail": "Dylan Laube’s Pro Bowl Nod Shows Raiders’ Player Development&nbsp;&nbsp;Yahoo Sports",
+      "image": "",
+      "source": "Google News: Sports",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVVVcTZrMWVpRWxrbEFma2trOXRyZWxUN040RXZpaV9KdnFENkdKQVdSY1hMUXUzakctazdUUUJYd0V1MURzU0ZZbHltU2FQeG9kQ1BZbU93U3c1bjdHQWN4MkFKWG9DWDNTWHJqU2dOM090bFNxS3VQSFI4VjhkZHVsMA?oc=5"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "detail": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "detail": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Google News: Sports",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Broncos Get Significant Injury News Ahead of Patriots Showdown - Yahoo Sports",
+      "detail": "Broncos Get Significant Injury News Ahead of Patriots Showdown&nbsp;&nbsp;Yahoo Sports",
+      "image": "",
+      "source": "Google News: Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFF5YmdaYkd4dEVaYzFyUklsdnJEQkV1eW5YUldWVlNtVmZxSjlzT1BFeW5oSzNMR3VaNmp6Y3lWYzhRN3BNYmF2YTdHWVlJNjNvcnFpd3pPZnJYWGJfR3VVM09Jb21NRTNmOXU1RVUtMnVSSUU5cGJ1aE9ETFNqTjdDSWFseU1LN3NNMjZXMHRlTUVl?oc=5"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "France24",
+      "flag": "🇫🇷",
+      "category": "world",
+      "headline": "US and Israel launch strikes on Iran",
+      "detail": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+      "image": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "The Guardian World",
+      "flag": "🇬🇧",
+      "category": "world",
+      "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "detail": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantMiddle East crisis – latest updatesThey used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness.Donald Trump declared on…",
+      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "detail": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "France24",
+      "flag": "🇫🇷",
+      "category": "world",
+      "headline": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "detail": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "detail": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "detail": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
       "region": "Channel News Asia",
       "flag": "🇸🇬",
       "category": "world",
-      "headline": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "headline": "Iran Guards say launching missile, drone attacks against US, Israeli targets",
+      "detail": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--epnfHdVJ--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Iran_US_War_66761.jpg?itok=B5cg_4Qs",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Al Jazeera",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "California hit by flash floods on New Year’s Day",
+      "detail": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "image": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Google News: Esports",
+      "flag": "🎮",
+      "category": "esports",
+      "headline": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esp - The Times of India",
+      "detail": "Jonathan, Dynamo and the world that MS Dhoni stepped into: The business of building careers in Indian esp&nbsp;&nbsp;The Times of India",
+      "image": "",
+      "source": "Google News: Esports",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQLTNEUWRmcE9UejlobjhwQjE3VmhuY0ctcEZJM0dORFJJZnlab245UW1MYVNFQ1M4T1htZ29DX0FsLWRGWVpZWXNxWWtHTTFWSkQ1a1VDNXh6QjM3aU1haG9UUWhCZi1STE9CaW9LREhNYndQRS0yZElHRVNpMFRRUWVKOGZpNmlCbkhBZ1B5eXA0X2RiVllfZVJQX0hIX1htRDZZSmMwM0FTc21sVHRuZk14MWNxcHNsZWlaalF1QjAyUHBDdmZidnlwN0t4Ukt1akJaSHhpUnlqRlhnWjV0WDJHYW53c1JKbGNVUWpZMU5NNmxBMzNORFNfWG82OEFBVVRYaG5zMnFQbUN3UnVrTUNUejFHUEwy0gGeAkFVX3lxTE5wUWNyQWFTSkVGSlpjZUhFSnJCNm9oUFFoLUhYaHFXcWowbjJxVDk4TDZPVU9xTVR4YVI0UGFsUTBEcXRaT2E3ZVVEdllOOHB2Qm1QUGRleUxRM0pxbkx3cW1kbjhfSHRmRGpOeEUtTVVFRERLb2k1UTBzeEZCRm4wWERtdmtXdGZfT3NXOFF0OVd2RjEyUnhRdlBJc29Md1NJaE4tVnVpQXl6OVdYTy1aX3dQQmhKaHhaR09rd3VvRnRPbW05dGhMWEF3U0l4ZFRObDdMSzVJdkdQMENhekxWWi0xdkVMUldJY1JJR010YjdDcFJpZ0dQbWNVek9vb2ZNdFRMVlhfV1BDM2RqM0JDVGMtaVlNSnBWYU1EclE?oc=5"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+      "detail": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the DR Congo government in Kinshasa and a coalition of rebel groups known as the Front for the Refoundation of the Nation (FRN), headed by former Congolese President Joseph Kabila.",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701020001.html"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Littler to face Humphries in huge semi-final clash",
+      "detail": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Channel News Asia",
+      "flag": "🇸🇬",
+      "category": "world",
+      "headline": "The Who to release first new album since 2019, says guitarist Pete Townshend",
+      "detail": "The 81-year-old musician revealed that the legendary British rock band has signed a new record deal, with a collection of songs due for delivery in late spring 2027.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--L1zPYEff--/c_crop,h_1125,w_2000,x_0,y_85/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/the-who-new-album-2027-pete-townshend.jpg?itok=pz4vgDIf",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Congo-Kinshasa: DR Congo - UN Chief Urges All Sides to Honour One-Month 'Humanitarian Pause'",
+      "detail": "[UN News] The UN's new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month \"humanitarian pause\" in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect the truce on every active front.",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701010257.html"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "US, Israel launch new strikes on Iran",
+      "detail": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
+      "image": "",
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "detail": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC World",
+      "flag": "🌐",
+      "category": "world",
+      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "detail": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "The Guardian Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "detail": "Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting.The glamour of European football under the lights at one of English football’s great amphitheatres has not been seen in…",
+      "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=140&quality=85&auto=format&fit=max&s=8a7f5417413717a807f0a8487660bd76",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "detail": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Channel News Asia",
+      "flag": "🇸🇬",
+      "category": "world",
+      "headline": "What causes deja vu? Why your brain makes you feel like you’ve been here before",
+      "detail": "This spooky feeling is challenging to study, but scientists have found some notable patterns.",
+      "image": "https://dam.mediacorp.sg/image/upload/s---LSKc_OZ--/c_crop,h_900,w_1600,x_0,y_386/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/sci-deja-vu-0.jpg?itok=YejayDUj",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/lifestyle/wellness/deja-vu-causes-6730296"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Channel News Asia",
+      "flag": "🇸🇬",
+      "category": "world",
+      "headline": "I’m over 50 and thought I had life figured out – but I’m still getting schooled by my two young sons",
+      "detail": "Michelle Bong Lejtenyi’s sons are teaching her lessons that decades of life experience haven’t taught her – from appreciating a noisy home and making peace with a battered couch to finding joy in rescuing a snail.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--l7vZaycv--/c_crop,h_1125,w_2000,x_0,y_52/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/10/motherhood-lessons-learnt.jpg?itok=2ESTyccq",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/lifestyle/women/motherhood-over-50-life-lessons-raising-young-sons-6699436"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "My family received death threats - Calvert-Lewin",
+      "detail": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Channel News Asia",
+      "flag": "🇸🇬",
+      "category": "world",
+      "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "detail": "Iran's top security body vowed to bring its enemies \"to their knees\" after the fresh strikes.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--vTeZyaSE--/c_crop,h_449,w_799,x_1,y_74/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T232551Z_2_LYNXMPEN001KZ_RTROPTP_3_IRAN-CRISIS-USA-ISRAEL.JPG?itok=yKg-2ntL",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+      "detail": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+      "image": "",
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Leeds beat struggling Everton to jump into top four",
+      "detail": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "Severe storm washes out New Year celebrations across California",
+      "detail": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.",
+      "image": "",
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC World",
+      "flag": "🌐",
+      "category": "world",
+      "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2 ม.ค.",
+      "region": "Channel News Asia",
+      "flag": "🇸🇬",
+      "category": "world",
+      "headline": "NBA-Davis says he fits Warriors style perfectly after blockbuster trade",
       "detail": "อ่านรายละเอียดเพิ่มเติมได้ที่ลิงก์ต้นฉบับ",
-      "image": "https://dam.mediacorp.sg/image/upload/s--wqThlcyJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T031423Z_1_LYNXMPEN0012U_RTROPTP_3_AI-SAFETY-ANTHROPIC.JPG?itok=nqfmvHA_",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Channel News Asia",
-      "flag": "🇸🇬",
-      "category": "world",
-      "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "detail": "Then-US President Dwight Eisenhower signed into law the Communist Control Act, outlawing the Communist Party, in 1954.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--P5yYkaeH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T232750Z_1_LYNXMPEMBU104_RTROPTP_3_USA-TRUMP.JPG?itok=v2mrah-X",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "BBC World",
-      "flag": "🌐",
-      "category": "world",
-      "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "detail": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-      "detail": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
       "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/sport/nba-davis-says-he-fits-warriors-style-perfectly-after-blockbuster-trade-6746176"
     },
     {
       "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
+      "region": "France24",
+      "flag": "🇫🇷",
       "category": "world",
-      "headline": "Gaza families live in dire conditions as world ushers in New Year",
-      "detail": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-      "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss"
+      "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "detail": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+      "image": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
     },
     {
       "time": "1 ม.ค.",
       "region": "Google News: Sports",
       "flag": "⚽",
       "category": "sports",
-      "headline": "Report: Christian McCaffrey is not expected to play this week - NBC Sports",
-      "detail": "Report: Christian McCaffrey is not expected to play this week&nbsp;&nbsp;NBC Sports",
+      "headline": "James Pearce goes unclaimed on waivers - NBC Sports",
+      "detail": "James Pearce goes unclaimed on waivers&nbsp;&nbsp;NBC Sports",
       "image": "",
       "source": "Google News: Sports",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnNTNDcwaDd1MG4tMkZhY1Vjd0d4WERUTUt4ZDRZU2FQZ2trMXAxWTBUc2FpLU5LT0IzUWFYWUd6ZmJ3Wkx4YlF4X3NtOEwxcTZ4ZHlYTE5vdzJnOHJjc055T3JIMzU1MGxUVzdRWDE3bnFzVURITTBHRHRxUTZmRHhxb0xid1VxLWhiSUEzUThlOTN4LUJvU3ZYaUFDZkJJYnBvV3FFRjc1dDA1dWtRMTNVOGtCbmZmZUh1emc3RQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNElKLU5ySHpBZmNMZmZnX3llZ1R1NVp6eEZEWVltQkt0RE81RDdrTzdCWi0tUFZkUTN0UHAwcm5IdFJfTkljMjVYSWM2MWpFQ21mak93eDRDQmhkSjRrQkxhVUZBLVNGZEYzRGc0UHBRQTI3QUVBT0hOcjZIajdfVDBkZ0lYT1dHMHdfRHhBR1k2QUV1YjdZbTRNS0hiemxnamc?oc=5"
     },
     {
       "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
+      "region": "France24",
+      "flag": "🇫🇷",
       "category": "world",
-      "headline": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "detail": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "headline": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "detail": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final…",
+      "image": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "Cuba marks revolution anniversary amid questions over US strikes",
+      "detail": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
       "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "Storm Eric disrupts New Year travel, cuts power across France",
+      "detail": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+      "image": "",
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "DW (Germany)",
+      "flag": "🇩🇪",
+      "category": "world",
+      "headline": "Murder of 9-year-old Roma girl shocks Hungary",
+      "detail": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+      "image": "",
+      "source": "DW (Germany)",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-xml-mrss"
     },
     {
       "time": "1 ม.ค.",
       "region": "Google News: Sports",
       "flag": "⚽",
       "category": "sports",
-      "headline": "Luka Doncic Shows Love to Lakers Teammates After Injury Absence - Yahoo Sports",
-      "detail": "Luka Doncic Shows Love to Lakers Teammates After Injury Absence&nbsp;&nbsp;Yahoo Sports",
+      "headline": "Rose Bowl postponement is a wake-up call: College Football Playoff needs to reclaim Saturdays - CBS Sports",
+      "detail": "Rose Bowl postponement is a wake-up call: College Football Playoff needs to reclaim Saturdays&nbsp;&nbsp;CBS Sports",
       "image": "",
       "source": "Google News: Sports",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdDAxODlPdTBRbEJfZ3ZnM2ppSHV6WHhzeTdweXdiUlNMQjFaMkFFSGU1N3ZoLVBHX2NjNFVOWWN3RUx5cUEwb1lETEJzLU9DaUp4RGYzSmtnV3VrRHFpRFNPQTdmek9mSDY3TFM4dWQ4SmNxamRtVmFCYXBpck1jalFGYzJBOTNYS2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVHptbktwSVBEdmV5VFpYdzJ1RkRzc195d1JXR1J0LTJYOUtHZ0VFTWoydUI0NmZhendhal9aempNampaMW5jRUNfOXA4b2xZWWVXbHhWQjBjWHRiUzY3b2xOMlVITzNOd0lQQ0VMSHlUNGdHREEwa3ZYQ3dpUFQ3TnJDSjlwMXJ3ay1VSnNrM19feGxseHp4UDM5dkxENzhvWExnMGZmSjlVcHlfaXZreTRQM1NzSHZNY3pTU0FhVWtaTzFTM0E?oc=5"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "detail": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "The Guardian Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+      "detail": "Wake Forest and Texas to meet on Saturday at 4pm ETRoads around Pasadena stadium submerged by floodingRose Parade postponed for first time in 138 yearsThe Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium.The College Football Playoff…",
+      "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "detail": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
     },
     {
       "time": "1 ม.ค.",
       "region": "BBC World",
       "flag": "🌐",
       "category": "world",
-      "headline": "At least 60 dead after avalanche buries Kashmir village",
-      "detail": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "detail": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
+      "region": "France24",
+      "flag": "🇫🇷",
       "category": "world",
-      "headline": "Trump announces 15 percent tariff on copper imports to US",
-      "detail": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-      "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+      "headline": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "detail": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
+      "image": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
     },
     {
       "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "Nigeria recalls UN ambassador over Cuba remarks",
-      "detail": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "region": "TechCrunch",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "How to regain control of your feed if you’re sticking with social media",
+      "detail": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
     },
     {
       "time": "1 ม.ค.",
       "region": "BBC World",
       "flag": "🌐",
       "category": "world",
-      "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "detail": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "detail": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "1 ม.ค.",
-      "region": "Al Jazeera",
-      "flag": "🌍",
+      "region": "BBC World",
+      "flag": "🌐",
       "category": "world",
-      "headline": "European leaders address war, economic challenges in New Year messages",
-      "detail": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "headline": "Inside Havana shipyard targeted by US strikes",
+      "detail": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Bacterial debris can reset cells' internal clocks",
+      "detail": "Different cells respond differently, and we don't know what mediates the effect.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "TechCrunch",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "SPACs are back, and robot makers are lining up to use them",
+      "detail": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
       "image": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "France24",
+      "flag": "🇫🇷",
+      "category": "world",
+      "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+      "detail": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent…",
+      "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
+      "source": "France24",
+      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "detail": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Google News: Esports",
+      "flag": "🎮",
+      "category": "esports",
+      "headline": "Our early predictions for the 2027 League of Legends season - Sheep Esports",
+      "detail": "Our early predictions for the 2027 League of Legends season&nbsp;&nbsp;Sheep Esports",
+      "image": "",
+      "source": "Google News: Esports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUhicldQZG9CUzM1TnNfQkRRakVPQ084ck9PWURJSUNJQzdkMktRVEVtRlBNbzNYLUJBRzFTd3B5TFRTTFlzZE1CTE9URUpzWGlLaW41VjA4OTVwOVp4Z2tuNEhZUWR5MWVGSWxxTG5KTmFmdkV4UXlpU3dOQ2d0eVFJMnU5X3hYalFpU3FwQWYzUVNCb2lxUXk1WGRoUQ?oc=5"
     },
     {
       "time": "1 ม.ค.",
       "region": "The Guardian World",
       "flag": "🇬🇧",
       "category": "world",
-      "headline": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-      "detail": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first…",
-      "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
+      "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "detail": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of EbolaThe Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.The ceasefire, described as a “humanitarian pause”, between the government and the Front for the…",
+      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC World",
+      "flag": "🌐",
+      "category": "world",
+      "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "detail": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
+      "detail": "[State Department] The following statement is released, further to the meeting of the Ceasefire Oversight and Verification Mechanism (COVM) held on 24 December 2026, by the representatives of the Government of the Democratic Republic of the Congo and the representatives of the Front for the Refoundation of the Nation, as well as the State of Qatar, the United States of America, the Republic of…",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701010196.html"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
+      "detail": "[RFI] A one-month humanitarian truce between the Congolese government and rebels led by former president Joseph Kabila has come into force across the front lines in the eastern Democratic Republic of Congo. Fighting in South Kivu province has reportedly forced more than 150,000 people from their homes since late November.",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701010195.html"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "detail": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Strange prehistoric squid was the chunkiest of its kind",
+      "detail": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Ars Technica",
+      "flag": "💻",
+      "category": "tech",
+      "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "detail": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Business",
+      "flag": "💰",
+      "category": "economy",
+      "headline": "Energy bills rise for millions as price cap jumps by 26%",
+      "detail": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "The Guardian Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "detail": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revengeThe best division in football reaches its climax on Sunday. It may even be the best division ever, if the Vikings and Packers win this week. If they do, the NFC North will finish a combined 35-9 against non-division opponents beating the bar set by the 1984 AFC…",
+      "image": "https://i.guim.co.uk/img/media/e76cbc7044a2676dd7e46008e66a2a51e5e8c1a6/309_0_3094_2476/master/3094.jpg?width=140&quality=85&auto=format&fit=max&s=09ec23066cd7fd663d550a16d2facc27",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "The Guardian Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+      "detail": "On the heels of another sports year that was chock full of surprises, Guardian US contributors make their bold predictions for the months to comeThe best, worst and weirdest of American sports in 2026Here are our bold predictions for 2027 in sports. Please note the bold (or should that be bold?) in bold predictions: these are mostly to be taken with a pinch of salt.*** Continue reading...",
+      "image": "https://i.guim.co.uk/img/media/b37c4216a5da2ba5d2b0e16578b58d4cbd3a1285/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2e735f5e981cae9cbd21b0bacd356521",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "The Guardian Sport",
+      "flag": "⚽",
+      "category": "sports",
+      "headline": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
+      "detail": "Historic showing includes wins against elite of the women’s game but ends in contentious circumstances in IstanbulBodhana Sivanandan, the 11-year-old Harrow schoolgirl who is England’s No 1 woman player, advanced to fresh records on Wednesday with a historic performance at the Women’s World Blitz Championship in Istanbul, Turkey. Blitz is three minutes per player for the entire game, plus an…",
+      "image": "https://i.guim.co.uk/img/media/8578f90adb7b24d5c847d361c120b36acf87c3d6/327_0_1704_1363/master/1704.jpg?width=140&quality=85&auto=format&fit=max&s=141f82c685e3566d2bcfc638ad145b5c",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Google News: Esports",
+      "flag": "🎮",
+      "category": "esports",
+      "headline": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch - Esports Insider",
+      "detail": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch&nbsp;&nbsp;Esports Insider",
+      "image": "",
+      "source": "Google News: Esports",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJhR21iNEZHekg0Z1dLbXN3bmtGY2lyREFGR0tlajNESmNNTjUxTlh5am5JTXNqSlBvQ2tNTXdCMmlWOURacUg2U0ZVMDBIVmRuSkpnanVJUUk5bTh5aUlkR3lYQkpFd3F2ZlRTWElfYUlxbWNDOEpIVlJKc2lTVUZBdjFLNWUzekpQblJYSlJOTE5DQ0F3VjFvV2Fkb1BtT19KRjdoSVBrZnBvcEt1Yjc5UEJhMnBXOFBFOVE4Yk1JZw?oc=5"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "Esports Insider",
+      "flag": "🎮",
+      "category": "esports",
+      "headline": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch",
+      "detail": "Chinese Counter-Strike organisation Lynn Vision has closed after almost a decade, after its CEO withdrew funding. Its exit adds to doubts over whether teams can pay their way in CS2. The post Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch appeared first on Esports Insider.",
+      "image": "",
+      "source": "Esports Insider",
+      "url": "https://esportsinsider.com/2027/01/lynn-vision-shuts-after-five-cs2-majors-as-owner-says-it-never-made-a-profit-on-his-watch"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Nigeria: Funding Shifts, Disease Outbreaks, Labour Disputes Shape Nigeria's Health Sector in 2026",
+      "detail": "[Premium Times] Health sector leaders who spoke to PREMIUM TIMES described the year as one of mixed developments, acknowledging progress in policy engagement and financing while urging the government to address longstanding structural problems.",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701010014.html"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "AllAfrica",
+      "flag": "🌍",
+      "category": "world",
+      "headline": "Uganda: Opposition, MPs Dismiss Museveni's End-of-Year Address As Out of Touch",
+      "detail": "[Nile Post] Opposition politicians and Members of Parliament have dismissed President Museveni's end-of-year address as out of touch with Uganda's political and economic realities, disputing his claims that opposition activities and parliamentary decisions have undermined investment.",
+      "image": "",
+      "source": "AllAfrica",
+      "url": "https://allafrica.com/stories/202701010009.html"
+    },
+    {
+      "time": "1 ม.ค.",
+      "region": "BBC Business",
+      "flag": "💰",
+      "category": "economy",
+      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "detail": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "1 ม.ค.",
@@ -178,180 +772,15 @@
       "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months"
     },
     {
-      "time": "1 ม.ค.",
-      "region": "The Guardian Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Premier League: 10 things to look out for this weekend",
-      "detail": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exitLatest table | Top scorers | Follow us on TikTok tooVictory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears and bolstering hopes of West Yorkshire hosting European football for the first…",
-      "image": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2cb5f0e3a7cdbfd4676543fa100c868e",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Channel News Asia",
-      "flag": "🇸🇬",
-      "category": "world",
-      "headline": "Twice’s Tzuyu officially leaves JYP Entertainment",
-      "detail": "The Taiwanese singer is now the fourth member of Twice to officially leave the South Korean agency.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--V46eXFhM--/c_crop,h_843,w_1500,x_0,y_188/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/01/16179.jpg?itok=FmqsOsa7",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/tzuyu-officially-leaves-jyp-6745161"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC World",
-      "flag": "🌐",
-      "category": "world",
-      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "detail": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Business",
-      "flag": "💰",
-      "category": "economy",
-      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "detail": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Channel News Asia",
-      "flag": "🇸🇬",
-      "category": "world",
-      "headline": "Struggling to keep your New Year’s resolutions? Try these 4 approaches",
-      "detail": "From setting annual themes to finding ways to stay accountable,&nbsp;four Singaporeans share how they approach their goals, while a wellness coach explains how these strategies can help.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--q5xN-Hgn--/c_crop,h_1125,w_2000,x_0,y_95/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/07/new_year_resolututions_istock.jpg?itok=TJainhDZ",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/lifestyle/wellness/how-new-year-resolutions-6608391"
-    },
-    {
       "time": "31 ธ.ค.",
       "region": "The Guardian Business",
       "flag": "💰",
       "category": "economy",
       "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "detail": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.Canadian core ​automobile…",
+      "detail": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.Canadian core ​automobile parts will face a…",
       "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
       "source": "The Guardian Business",
       "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Sports",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "The best, worst and weirdest of American sports in 2026 | US sports - The Guardian",
-      "detail": "The best, worst and weirdest of American sports in 2026 | US sports&nbsp;&nbsp;The Guardian",
-      "image": "",
-      "source": "Google News: Sports",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2FSV0Zqd2dScHAxYzBwR0w5VEc4aVBLZHZMcTNEdHdQU09zNTFJNlgzVVJ2Y3NtNXJCaWR6UjMweUFmOUV5cnJJT25IUXFoXzlHY3ZtZXFTZmRCdlhfWGpoNFZFdjQyVk5KdGFnMlhETWFHVWoxTTNmVWUyM1N1MkVDNnduSW92STdaaDFxNlNZWVVMTVE5cUY4SG5wYmdQ?oc=5"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Channel News Asia",
-      "flag": "🇸🇬",
-      "category": "world",
-      "headline": "Where to drink in Tokyo: 9 cocktail bars worth adding to your next trip",
-      "detail": "At one bar, a bartender stirs cocktails with a juniper branch. At another, your drink arrives in a mechanical flower that blooms at the table.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--lCKesdi---/c_crop,h_543,w_966,x_11,y_195/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/hero-bar-benfiddich_punch-room.jpg?itok=JhPpZ-fy",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/luxury/experiences/where-drink-tokyo-cocktail-bars-6737501"
-    },
-    {
-      "time": "1 ม.ค.",
-      "region": "Channel News Asia",
-      "flag": "🇸🇬",
-      "category": "world",
-      "headline": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing",
-      "detail": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--3o7f5QiU--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2025/12/17/money_cash_singapore_dollar_bills.jpg?itok=6q32elkA",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-      "detail": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
-      "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
-      "source": "France24",
-      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC World",
-      "flag": "🌐",
-      "category": "world",
-      "headline": "Trump says US working to get stranded Americans out of Cuba",
-      "detail": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC World",
-      "flag": "🌐",
-      "category": "world",
-      "headline": "'The toughest year for Cubans' - BBC reports from Havana",
-      "detail": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "detail": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Everton to open talks with Espanyol striker Fernandez",
-      "detail": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
-      "detail": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful, serious and responsible dialogue\".",
-      "image": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg",
-      "source": "France24",
-      "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Black football pioneer Stacey dies aged 82",
-      "detail": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "31 ธ.ค.",
@@ -366,39 +795,6 @@
     },
     {
       "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "The men's footballers who could be on the move in January",
-      "detail": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-      "detail": "อ่านรายละเอียดเพิ่มเติมได้ที่ลิงก์ต้นฉบับ",
-      "image": "",
-      "source": "France24",
-      "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "The Guardian Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
-      "detail": "Za’Darius Smith could miss next game after skirmishPearce has pending criminal case after February arrest23-year-old was charged in domestic violence incidentThe Atlanta Falcons released former first-round draft pick James Pearce Jr on Thursday.While the Falcons did ⁠not disclose a reason, NFL Network reported the move followed an altercation in practice with fellow pass rusher ⁠Za’Darius Smith.…",
-      "image": "https://i.guim.co.uk/img/media/234321f4bbafbbd1f0101749df325b9394a28260/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=68f27c52fa51e32c716d3be0fda67c49",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith"
-    },
-    {
-      "time": "31 ธ.ค.",
       "region": "TechCrunch",
       "flag": "💻",
       "category": "tech",
@@ -407,17 +803,6 @@
       "image": "",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "India's space start-ups struggle to lift off commercially",
-      "detail": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-xml-mrss"
     },
     {
       "time": "31 ธ.ค.",
@@ -432,17 +817,6 @@
     },
     {
       "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "France takes down ID and passport website as a precaution after hacks",
-      "detail": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country faced an \"unprecedented wave\" of AI-powered cyberattacks.",
-      "image": "https://s.france24.com/media/display/9b322ba2-04f8-11f2-9425-595a5dbdf734/w:1024/p:16x9/a88bfdbfde67410a511bfc423f81c8d2d16c858b.jpg",
-      "source": "France24",
-      "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
-    },
-    {
-      "time": "31 ธ.ค.",
       "region": "The Guardian Business",
       "flag": "💰",
       "category": "economy",
@@ -451,116 +825,6 @@
       "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
       "source": "The Guardian Business",
       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "Liberia: Liberia Held the Gavel as the United Nations Made History",
-      "detail": "[allAfrica] New York -- There are moments in the life of a nation when the significance is not immediately apparent. It sometimes takes the perspective of history to fully appreciate what has occurred. December 2026 may well be one such moment for Liberia.",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310483.html"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-      "detail": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
-      "image": "https://s.france24.com/media/display/ee6ef68a-0537-11f2-b2eb-b345180e84f4/w:1024/p:16x9/Avalanche-Kashmir-10.png",
-      "source": "France24",
-      "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "detail": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "France24",
-      "flag": "🇫🇷",
-      "category": "world",
-      "headline": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "detail": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a…",
-      "image": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg",
-      "source": "France24",
-      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "US: Trump signs aviation safety bill after deadly midair collision",
-      "detail": "The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "TechCrunch",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "detail": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "image": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "TechCrunch",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "detail": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-      "image": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "After US airstrikes, an uneasy calm in Havana",
-      "detail": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Sports",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "NBA New Year's resolutions: 1 goal for every team in 2027 - Yahoo Sports",
-      "detail": "NBA New Year's resolutions: 1 goal for every team in 2027&nbsp;&nbsp;Yahoo Sports",
-      "image": "",
-      "source": "Google News: Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT2ljd1p1V1VCU01OcVVCNzFFNzhrSTZzQ3RsaVJDbXhRLTAtTTM1RTU1LW82bWJhZDJiYjZjQ21oMUN5ZW5pbWFzeTBHeXN4dzQ2d3BVRlY1dzdKN1JsUWVYVkxybW5mejVram5qM1BMd2EyQ09LTFlTZmlQc0RiWHVVZVhKbWtFRnFlczJuai00ZUFEWlI3TGhCS1J0VHNSRWlHbFUzN0xjbm8?oc=5"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-      "detail": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "31 ธ.ค.",
@@ -575,28 +839,6 @@
     },
     {
       "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "The world celebrates Beethoven's bicentennial",
-      "detail": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "DW (Germany)",
-      "flag": "🇩🇪",
-      "category": "world",
-      "headline": "Why the synthesizer is the 2027 Instrument of the Year",
-      "detail": "The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.",
-      "image": "",
-      "source": "DW (Germany)",
-      "url": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-      "time": "31 ธ.ค.",
       "region": "Google News: Sports",
       "flag": "⚽",
       "category": "sports",
@@ -608,50 +850,6 @@
     },
     {
       "time": "31 ธ.ค.",
-      "region": "The Guardian Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "detail": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots onIt’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note. I want my five pints of Kronenbourg before desperately failing to kiss anyone…",
-      "image": "https://i.guim.co.uk/img/media/5432b2b66b3e98dcb39779c0e7eb08cde562b937/0_0_4975_3980/master/4975.jpg?width=140&quality=85&auto=format&fit=max&s=9b438ac706edd6a1d25f9d0b68e46523",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "detail": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "South Africa: South Africa Confirms One Case of the Zika Virus",
-      "detail": "[SAnews.gov.za] The National Health Department says a laboratory-confirmed case of the Zika virus infection has been detected through the Notifiable Medical Conditions (NMC) Surveillance System in an individual who recently travelled to Vietnam.",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310399.html"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
-      "detail": "[Shabelle] Washington -- President Donald Trump signed an executive order Wednesday prohibiting money transfers to Somalia from or through the United States, escalating his repeated attacks on Somalis and the African nation.",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310396.html"
-    },
-    {
-      "time": "31 ธ.ค.",
       "region": "BBC Business",
       "flag": "💰",
       "category": "economy",
@@ -660,28 +858,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "The best cars Ars Technica drove in 2026",
-      "detail": "Here are the vehicles that pushed our buttons this year—in a good way.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Esports",
-      "flag": "🎮",
-      "category": "esports",
-      "headline": "Wisconsin's first esports program ranking shows the best hardware doesn't matter - Milwaukee Journal Sentinel",
-      "detail": "Wisconsin's first esports program ranking shows the best hardware doesn't matter&nbsp;&nbsp;Milwaukee Journal Sentinel",
-      "image": "",
-      "source": "Google News: Esports",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbTk3eDNTMElmS0U5ZDBORmpBenRqTmFjVlQtZUZmSGFZQVV2R0ZMbENYLWRYT2ZtUTFQenpEOXNRa3c0TUp3ZGlmbTIwMWgtRXQxTGhUTTJDSDd6cDg3dVdJTEZrS1E2cm1WeHRQbnV5amtCcWpsR0F3TkNQSkVRQURMLUlqZkRDdmhwMXhsQVpmb0ZGVllaUm5QdU5ybWxPSjNtQ3hoeWxFUVVPX1BzaVRBemFGeWNteUlFTVphWklZNG81dmlubXNLVTB2SFJD?oc=5"
     },
     {
       "time": "31 ธ.ค.",
@@ -704,50 +880,6 @@
       "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
       "source": "The Guardian Business",
       "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Sports",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "The best sporting events we watched in 2026, from the Olympics to NBA Finals - The New York Times",
-      "detail": "The best sporting events we watched in 2026, from the Olympics to NBA Finals&nbsp;&nbsp;The New York Times",
-      "image": "",
-      "source": "Google News: Sports",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkZ3Um9DeUdROVZLS0ZadzJHMnZ0WF9xMWZOWFhYM0VRbC1TeWRCSkZqc0tPWWx5S182S2NpSmd5bG42aW9UZmpCZ0V0TGM4eG5wMVhWRUdPTjJiem4xUEY0Tlk1VzlLTGRSSFFiLWgxRk1yN1YxbjZDLUg1Y0FwVHNyZThzb1FWWG5YYzA1SExfUjVBa0kwa3l2Qm4wbWt6ZGRj?oc=5"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Business",
-      "flag": "💰",
-      "category": "economy",
-      "headline": "Household energy bills forecast to fall in spring - but by just 1%",
-      "detail": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "The Guardian Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "The best, worst and weirdest of American sports in 2026",
-      "detail": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sportsFor every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the…",
-      "image": "https://i.guim.co.uk/img/media/d5ca60613e2a5a32247e588a6c0fdc240d64ffaf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61c7fb45c49cf8abf4b86eff3673fad3",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Esports",
-      "flag": "🎮",
-      "category": "esports",
-      "headline": "British Esports wins full IESF membership and a vote as federation rewrites its rules - Esports Insider",
-      "detail": "British Esports wins full IESF membership and a vote as federation rewrites its rules&nbsp;&nbsp;Esports Insider",
-      "image": "",
-      "source": "Google News: Esports",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUIzTFFNMmFMdFNtRVI5SEhaeVVKZTZHT2lyNU5jeHJLVnNrLVlsbjdHZkUzRXJpZ3VPY0wtUVJHel9hd054MzI4Y2xCQ0tySXN5aFFkOFZZQnozVmRYTXd2ZW1JZnVWTE1PRWQ2bXIwS3BDNHhoMU5iUUNGcFN0Vnp0TUFHcVdkbVBjSGl3MHpFcm5oMnczUGVTOVZUem1vVUI3eDRILTBHQzByYVhPSXp6VW9Ud21JZml5Uw?oc=5"
     },
     {
       "time": "31 ธ.ค.",
@@ -795,50 +927,6 @@
     },
     {
       "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
-      "detail": "[allAfrica] U.S. President Donald Trump has signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act (AGOA), ending their duty-free access to the US market from 1 January 2027.",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310203.html"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "Google News: Esports",
-      "flag": "🎮",
-      "category": "esports",
-      "headline": "DRX look beyond esports with planned Singapore IPO - Sheep Esports",
-      "detail": "DRX look beyond esports with planned Singapore IPO&nbsp;&nbsp;Sheep Esports",
-      "image": "",
-      "source": "Google News: Esports",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanRrNnhQX1BuNHpES181dFhsRzlrU0Q0Y3lUdkpIOGl2WVd1d0MzX1JPY2pxTk1QTmkyR1owOXBDenktUm1IQnN3SmdwV1J3UzllT21QWDNCeXF2TVlMZjFHX0ZxRTMyMnZaQlpoVXh2cFdSUWNjc1FzZkRCNEJlNExtM3ZKV3F0OVRodmVZbEJuTF9UeW5STDhwZw?oc=5"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "BBC Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Tribe could have lost some sight in right eye without Christmas operation",
-      "detail": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "Africa: All of Africa Today - December 31, 2026",
-      "detail": "[allAfrica]",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310170.html"
-    },
-    {
-      "time": "31 ธ.ค.",
       "region": "The Guardian World",
       "flag": "🇬🇧",
       "category": "world",
@@ -847,17 +935,6 @@
       "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e",
       "source": "The Guardian World",
       "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
-    },
-    {
-      "time": "31 ธ.ค.",
-      "region": "AllAfrica",
-      "flag": "🌍",
-      "category": "world",
-      "headline": "South Africa: Gauteng Health Pressed Over Medicine Shortages - South African News Briefs - December 31, 2026",
-      "detail": "[allAfrica]",
-      "image": "",
-      "source": "AllAfrica",
-      "url": "https://allafrica.com/stories/202612310169.html"
     },
     {
       "time": "31 ธ.ค.",
@@ -883,6 +960,17 @@
     },
     {
       "time": "31 ธ.ค.",
+      "region": "Google News: Esports",
+      "flag": "🎮",
+      "category": "esports",
+      "headline": "South Side Chicago man built a video game tournament side project into a 17-year esports career - CBS News",
+      "detail": "South Side Chicago man built a video game tournament side project into a 17-year esports career&nbsp;&nbsp;CBS News",
+      "image": "",
+      "source": "Google News: Esports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1ZOMUt5TWNFYnRKTEg1ZmctZU8zdUt3OFlGTndUZ1hzM3NHR001Sk4xT0lKTmJEdjRuSll3ZVJzcUdwMmVrZE90MUkyandieUFVaFNvRUEzV2FhNERxU0VQR3FJdVNyVlh3a2w0QjdXM1FuX3VEejZHVTRIZ01SUXNRRlpkMlNIMHJLMkZ3?oc=5"
+    },
+    {
+      "time": "31 ธ.ค.",
       "region": "BBC Technology",
       "flag": "💻",
       "category": "tech",
@@ -893,15 +981,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "time": "31 ธ.ค.",
+      "time": "30 ธ.ค.",
       "region": "Google News: Esports",
       "flag": "🎮",
       "category": "esports",
-      "headline": "Kevin Fair on running Chicago esports organization, goals for 2027 - CBS News",
-      "detail": "Kevin Fair on running Chicago esports organization, goals for 2027&nbsp;&nbsp;CBS News",
+      "headline": "NIP Group Bets on Bitcoin for Profit as Price Sits Below Its Mining Cost - The Esports Advocate",
+      "detail": "NIP Group Bets on Bitcoin for Profit as Price Sits Below Its Mining Cost&nbsp;&nbsp;The Esports Advocate",
       "image": "",
       "source": "Google News: Esports",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjJRd1h6OGc1U0FFeU16VDhWV3NWTTM1YjFMY0d6NmQzYnJJeUhnTmwxVnpPaFF4M0R1aGpYOGpyUmVqc0FGaE4yNkRzTFExM2w4V2pBdkVubUQzckd6TFRCUDg0M09nM3JkaUxiX3lVWGpzYXpSZG5lTzVMWEZ4bmdocVNJRXF3a3dWTkFucnJzcmY1WHBkLXJpa3FCRU5FeW1EMzFaTQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GSGlyUmxjMUpoTndfc0tJRkdDQVRFZ1FSb2h2OHNHQkY2WTZ2NHllTTBjSW5kLUM2OE92UTdDRjJIQ1lUamZ3aEVISWo2cGtwV082dU5UVlN4d0RJTVEyaTFEYXNQaHNjM05wc0l4R2xhZXA1NUl5c3M0bkJMak0?oc=5"
     },
     {
       "time": "30 ธ.ค.",
@@ -913,28 +1001,6 @@
       "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
       "source": "The Guardian Business",
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
-    },
-    {
-      "time": "30 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "detail": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
-    },
-    {
-      "time": "30 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "The Trump Administration doesn't have a science policy; it has four",
-      "detail": "The administration's approach to science is even more confused than it needs to be.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
     },
     {
       "time": "30 ธ.ค.",
@@ -971,39 +1037,6 @@
     },
     {
       "time": "30 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "detail": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
-    },
-    {
-      "time": "30 ธ.ค.",
-      "region": "Ars Technica",
-      "flag": "💻",
-      "category": "tech",
-      "headline": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "detail": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
-    },
-    {
-      "time": "30 ธ.ค.",
-      "region": "Google News: Esports",
-      "flag": "🎮",
-      "category": "esports",
-      "headline": "LCK secures sale rights for Dplus KIA's league slot - Inven Global",
-      "detail": "LCK secures sale rights for Dplus KIA's league slot&nbsp;&nbsp;Inven Global",
-      "image": "",
-      "source": "Google News: Esports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3Y0M0NZcnc4VHBfZkFpM2xtQ1ZvNV9nOWFPQThnbkFVbDBHbnFZZk83V1NIMlNWZjJJQ3ZHbVp6V2tIVEVkb0JaQm9fR0NKRE94WExibmVKUUNzdU9STEtPZlk5UG1CQmJVSTVvSXR6N1o3aEtnN0RIQUFRQk96NEI3bTdja2k1LW05aGdOdFpLSnBIUjJ3YQ?oc=5"
-    },
-    {
-      "time": "30 ธ.ค.",
       "region": "BBC Technology",
       "flag": "💻",
       "category": "tech",
@@ -1012,17 +1045,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "30 ธ.ค.",
-      "region": "The Guardian Sport",
-      "flag": "⚽",
-      "category": "sports",
-      "headline": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
-      "detail": "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly isThe Dallas Cowboys are enduring one of the most disappointing seasons in their history – a history that goes back to 1960. Nobody in America wants the franchise’s “America’s Team” nickname to stick, because nobody in America wants…",
-      "image": "https://i.guim.co.uk/img/media/9d3c7d3b4bb92573e115c71351815364ee24ccfa/874_0_5665_4534/master/5665.jpg?width=140&quality=85&auto=format&fit=max&s=6753c41165f812767f7c2eaf7f7e5802",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
     },
     {
       "time": "30 ธ.ค.",
@@ -1092,17 +1114,6 @@
     },
     {
       "time": "27 ธ.ค.",
-      "region": "The Guardian World",
-      "flag": "🇬🇧",
-      "category": "world",
-      "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "detail": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital,…",
-      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-    },
-    {
-      "time": "27 ธ.ค.",
       "region": "Esports Insider",
       "flag": "🎮",
       "category": "esports",
@@ -1111,17 +1122,6 @@
       "image": "",
       "source": "Esports Insider",
       "url": "https://esportsinsider.com/2026/12/nip-and-omg-sit-out-2027-lpl-after-nip-group-wrote-down-its-league-rights-by-41-3-million"
-    },
-    {
-      "time": "26 ธ.ค.",
-      "region": "Esports Insider",
-      "flag": "🎮",
-      "category": "esports",
-      "headline": "Spirit drop zont1x again, leaving a four-man CS2 core weeks before PGL Bucharest",
-      "detail": "Team Spirit head into 2027 without Myroslav 'zont1x' Plakhotia, whose second spell in their CS2 side is over. The 2026 title winners have yet to fill the fifth place, and PGL Bucharest begins in under a month. The post Spirit drop zont1x again, leaving a four-man CS2 core weeks before PGL Bucharest appeared first on Esports Insider.",
-      "image": "",
-      "source": "Esports Insider",
-      "url": "https://esportsinsider.com/2026/12/spirit-drop-zont1x-again-leaving-a-four-man-cs2-core-weeks-before-pgl-bucharest"
     }
   ]
 }
